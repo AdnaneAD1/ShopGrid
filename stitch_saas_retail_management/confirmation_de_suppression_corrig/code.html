@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Delete Confirmation Modal</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts for Digital Ledger Theme -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#186b4c",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "ink-soft": "#3A456B",
+                        "secondary-fixed": "#a4f3cb",
+                        "inverse-surface": "#30312e",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e4e2dd",
+                        "surface-tint": "#535d7e",
+                        "primary-fixed": "#dae1ff",
+                        "surface-container-low": "#f5f3ee",
+                        "on-tertiary-container": "#bb7d15",
+                        "outline": "#76767e",
+                        "tertiary-fixed-dim": "#ffb956",
+                        "on-secondary-fixed-variant": "#005237",
+                        "surface-container": "#f0eee9",
+                        "on-tertiary-fixed": "#2a1800",
+                        "background": "#fbf9f4",
+                        "primary": "#010a27",
+                        "marigold": "#E8A33D",
+                        "primary-container": "#16213e",
+                        "ink": "#16213E",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#eae8e3",
+                        "secondary-fixed-dim": "#89d6b0",
+                        "tertiary": "#150a00",
+                        "on-surface": "#1b1c19",
+                        "on-secondary-fixed": "#002114",
+                        "tertiary-container": "#321e00",
+                        "tertiary-fixed": "#ffddb5",
+                        "primary-fixed-dim": "#bbc5eb",
+                        "alert": "#C1443C",
+                        "paper": "#F5F3EE",
+                        "inverse-on-surface": "#f2f1ec",
+                        "inverse-primary": "#bbc5eb",
+                        "secondary-container": "#a4f3cb",
+                        "on-surface-variant": "#45464d",
+                        "surface": "#fbf9f4",
+                        "line": "#E3DFD3",
+                        "on-primary-fixed": "#0f1a37",
+                        "market-green": "#2F7D5C",
+                        "muted": "#8A8676",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1b1c19",
+                        "on-primary-fixed-variant": "#3b4665",
+                        "surface-bright": "#fbf9f4",
+                        "on-primary-container": "#7e89ab",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "surface-container-highest": "#e4e2dd",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c6c6ce",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#217151",
+                        "surface-dim": "#dcdad5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "20px",
+                        "margin-page": "24px",
+                        "gutter": "20px",
+                        "item-gap": "8px",
+                        "stack-lg": "40px",
+                        "unit": "4px",
+                        "stack-sm": "12px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Space Grotesk"],
+                        "data-sm": ["IBM Plex Mono"],
+                        "data-lg": ["IBM Plex Mono"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Space Grotesk"],
+                        "data-md": ["IBM Plex Mono"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-sm": ["Inter"],
+                        "label-caps": ["IBM Plex Mono"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "data-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "data-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "data-md": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+                        "body-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background min-h-screen relative overflow-hidden font-body-md text-on-background">
+<!-- 
+        Note: Navigation shell is suppressed per strict instructions for transactional/focused intent pages 
+        (e.g., Delete Confirmation modals).
+    -->
+<!-- Simulated UI Background behind the modal to provide context -->
+<div aria-hidden="true" class="absolute inset-0 p-gutter flex flex-col gap-stack-md opacity-40 select-none pointer-events-none">
+<div class="w-full h-12 bg-surface-container rounded-lg border border-line"></div>
+<div class="w-full h-64 bg-surface-container rounded-xl border border-line"></div>
+<div class="flex gap-item-gap">
+<div class="w-1/2 h-32 bg-surface-container rounded-xl border border-line"></div>
+<div class="w-1/2 h-32 bg-surface-container rounded-xl border border-line"></div>
+</div>
+</div>
+<!-- Modal Overlay -->
+<div class="absolute inset-0 bg-ink/50 backdrop-blur-[2px] flex items-center justify-center p-gutter z-50 transition-opacity duration-300">
+<!-- Modal Container (Digital Ledger styling: white bg, sharp borders) -->
+<div class="bg-surface-container-lowest border border-line rounded-[14px] p-stack-md w-full max-w-[420px] flex flex-col shadow-2xl transform scale-100 transition-transform duration-300">
+<!-- Icon Header -->
+<div class="mb-stack-sm flex justify-start">
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center">
+<span class="material-symbols-outlined text-alert text-[28px]" style="font-variation-settings: 'FILL' 1;">
+                        warning
+                    </span>
+</div>
+</div>
+<!-- Text Content -->
+<h2 class="font-headline-md text-headline-md text-ink mb-item-gap">
+                Supprimer cet employé ?
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg leading-relaxed">
+                Cette action est irréversible. Toutes les données rattachées à Omar Sy seront conservées pour l'historique mais son accès sera révoqué.
+            </p>
+<!-- Actions -->
+<div class="flex flex-col-reverse sm:flex-row justify-end gap-item-gap sm:gap-stack-sm">
+<!-- Ghost Button -->
+<button class="bg-surface-container-lowest border border-line text-ink-soft font-data-md text-data-md py-3 px-5 rounded-lg text-center cursor-pointer hover:bg-surface-container transition-colors duration-200 active:scale-95 w-full sm:w-auto">
+                    Annuler
+                </button>
+<!-- Primary Alert Button with tinted glow -->
+<button class="bg-alert text-on-error font-data-md text-data-md py-3 px-5 rounded-lg text-center cursor-pointer shadow-[0_4px_16px_rgba(193,68,60,0.35)] hover:brightness-95 transition-all duration-200 active:scale-[0.98] w-full sm:w-auto">
+                    Supprimer définitivement
+                </button>
+</div>
+</div>
+</div>
+</body></html>

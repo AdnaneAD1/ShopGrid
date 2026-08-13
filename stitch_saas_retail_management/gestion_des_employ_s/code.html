@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestion des Employés</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#ffddb5",
+                      "primary-fixed-dim": "#bbc5eb",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#a4f3cb",
+                      "surface-container-high": "#eae8e3",
+                      "on-tertiary-fixed": "#2a1800",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb956",
+                      "on-tertiary-fixed-variant": "#643f00",
+                      "surface-container": "#f0eee9",
+                      "on-background": "#1b1c19",
+                      "secondary-fixed-dim": "#89d6b0",
+                      "on-primary": "#ffffff",
+                      "ink": "#16213E",
+                      "primary-container": "#16213e",
+                      "on-secondary-fixed": "#002114",
+                      "tertiary-container": "#321e00",
+                      "tertiary": "#150a00",
+                      "surface-container-highest": "#e4e2dd",
+                      "paper": "#F5F3EE",
+                      "market-green": "#2F7D5C",
+                      "background": "#fbf9f4",
+                      "ink-soft": "#3A456B",
+                      "alert": "#C1443C",
+                      "primary": "#010a27",
+                      "on-error": "#ffffff",
+                      "secondary": "#186b4c",
+                      "on-primary-fixed": "#0f1a37",
+                      "surface-tint": "#535d7e",
+                      "outline-variant": "#c6c6ce",
+                      "on-surface": "#1b1c19",
+                      "outline": "#76767e",
+                      "on-surface-variant": "#45464d",
+                      "inverse-on-surface": "#f2f1ec",
+                      "surface-variant": "#e4e2dd",
+                      "on-secondary-fixed-variant": "#005237",
+                      "on-primary-container": "#7e89ab",
+                      "on-secondary-container": "#217151",
+                      "surface-container-low": "#f5f3ee",
+                      "line": "#E3DFD3",
+                      "surface-dim": "#dcdad5",
+                      "surface-bright": "#fbf9f4",
+                      "primary-fixed": "#dae1ff",
+                      "muted": "#8A8676",
+                      "error-container": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "inverse-surface": "#30312e",
+                      "surface": "#fbf9f4",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#bb7d15",
+                      "secondary-container": "#a4f3cb",
+                      "error": "#ba1a1a",
+                      "inverse-primary": "#bbc5eb",
+                      "marigold": "#E8A33D",
+                      "on-primary-fixed-variant": "#3b4665"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "item-gap": "8px",
+                      "margin-page": "24px",
+                      "unit": "4px",
+                      "stack-lg": "40px",
+                      "stack-md": "20px",
+                      "stack-sm": "12px",
+                      "gutter": "20px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "IBM Plex Mono"
+                      ],
+                      "headline-sm": [
+                              "Space Grotesk"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "data-lg": [
+                              "IBM Plex Mono"
+                      ],
+                      "data-sm": [
+                              "IBM Plex Mono"
+                      ],
+                      "data-md": [
+                              "IBM Plex Mono"
+                      ],
+                      "headline-md": [
+                              "Space Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Space Grotesk"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "15px",
+                              {
+                                      "lineHeight": "22px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.08em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-sm": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "data-lg": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "data-sm": [
+                              "11px",
+                              {
+                                      "lineHeight": "14px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "data-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "13px",
+                              {
+                                      "lineHeight": "18px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.paper');
+            color: theme('colors.ink');
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: theme('colors.surface-container-low'); 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: theme('colors.outline-variant'); 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: theme('colors.outline'); 
+        }
+        
+        .receipt-row {
+            border-bottom: 1px solid theme('colors.line');
+        }
+        .receipt-row:last-child {
+            border-bottom: none;
+        }
+        
+        /* Subtle Marigold Glow for FAB */
+        .fab-glow {
+            box-shadow: 0 4px 14px 0 rgba(232, 163, 61, 0.39);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-24 md:pb-8 antialiased selection:bg-marigold selection:text-ink">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim border-b border-line dark:border-outline-variant fixed top-0 w-full z-50 transition-all active:scale-98 duration-200">
+<div class="flex justify-between items-center px-margin-page h-16 w-full z-50">
+<!-- Leading Icon & Brand -->
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="storefront" data-weight="fill" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<span class="font-headline-sm text-headline-sm text-ink dark:text-inverse-on-surface">Chez Aïcha</span>
+</div>
+<!-- Trailing Action -->
+<button class="flex items-center text-primary dark:text-primary-fixed hover:bg-surface-container-low dark:hover:bg-surface-container-highest px-3 py-1.5 rounded-lg transition-colors">
+<span class="font-data-md text-data-md">● En ligne</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-24 px-gutter md:mx-auto md:max-w-[600px] flex flex-col gap-stack-lg">
+<!-- Page Header -->
+<section class="flex flex-col gap-2">
+<h1 class="font-headline-lg text-headline-lg text-ink">Équipe</h1>
+<p class="font-body-md text-body-md text-ink-soft">Gestion des accès et rôles collaborateurs.</p>
+</section>
+<!-- Search / Filter -->
+<section class="flex gap-item-gap">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-muted" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border border-line rounded-lg py-2.5 pl-10 pr-4 font-body-md text-body-md text-ink placeholder:text-muted focus:outline-none focus:border-marigold focus:ring-1 focus:ring-marigold transition-all shadow-sm" placeholder="Rechercher un employé..." type="text"/>
+</div>
+<button class="bg-surface-container-lowest border border-line rounded-lg px-3 flex items-center justify-center hover:bg-surface-container-low transition-colors shadow-sm text-ink-soft">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</button>
+</section>
+<!-- Employee List (Ledger Style) -->
+<section class="bg-surface-container-lowest border border-line rounded-xl overflow-hidden shadow-sm flex flex-col">
+<!-- List Header (Hidden on small mobile, visible on sm and up for clarity, but keeping it ledger-like) -->
+<div class="hidden sm:grid grid-cols-[1fr_auto_auto] gap-4 px-4 py-3 border-b border-line bg-surface-container-low">
+<span class="font-label-caps text-label-caps text-muted">EMPLOYÉ</span>
+<span class="font-label-caps text-label-caps text-muted w-24 text-right">RÔLE</span>
+<span class="font-label-caps text-label-caps text-muted w-20 text-right">STATUT</span>
+</div>
+<!-- Employee Row 1 -->
+<div class="receipt-row flex items-center justify-between p-4 hover:bg-surface-bright cursor-pointer transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed-dim flex items-center justify-center text-ink font-headline-sm text-headline-sm border border-line">
+                        A
+                    </div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-ink font-semibold">Aïcha Diallo</span>
+<span class="font-data-sm text-data-sm text-muted sm:hidden">Propriétaire</span>
+</div>
+</div>
+<div class="flex items-center gap-4 sm:gap-6">
+<span class="hidden sm:block font-data-md text-data-md text-ink-soft w-24 text-right">Manager</span>
+<div class="w-20 flex justify-end">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-market-green/10 text-market-green font-data-sm text-data-sm border border-market-green/20">
+                            Actif
+                        </span>
+</div>
+<button class="text-muted group-hover:text-ink transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Employee Row 2 -->
+<div class="receipt-row flex items-center justify-between p-4 hover:bg-surface-bright cursor-pointer transition-colors group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-ink font-headline-sm text-headline-sm border border-line overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a young man, warm lighting, simple studio background, subtle smile, capturing a modern approachable retail worker vibe. Shot on 35mm, crisp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_XgwqkWfHHomTM-iNdW_nPCJ8jHUJhed1EnQ6PAFtaWgmRbcj3KKjFGA0f2dSP-kY_vVqSeYQMWFplFzZjSZ2GlI4kL1BglApiZX1mbt6BCZGRjAg3yAUEBldn9dQvaDf-7ttn4uuqrfhcu8bEm3SUK3cVwzEo5qKRoiDa4QcAQvMx03R-9eaAOhhmWfrZI1xUAWenoDXKzWvx4DxbtxT9XucWcMj0rF89Hsrvb9bi_r5olzNLRbv2A"/>
+</div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-ink font-semibold">Omar Sy</span>
+<span class="font-data-sm text-data-sm text-muted sm:hidden">Vendeur</span>
+</div>
+</div>
+<div class="flex items-center gap-4 sm:gap-6">
+<span class="hidden sm:block font-data-md text-data-md text-ink-soft w-24 text-right">Vendeur</span>
+<div class="w-20 flex justify-end">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-market-green/10 text-market-green font-data-sm text-data-sm border border-market-green/20">
+                            Actif
+                        </span>
+</div>
+<button class="text-muted group-hover:text-ink transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Employee Row 3 -->
+<div class="receipt-row flex items-center justify-between p-4 hover:bg-surface-bright cursor-pointer transition-colors group opacity-60">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-muted font-headline-sm text-headline-sm border border-line">
+                        M
+                    </div>
+<div class="flex flex-col">
+<span class="font-body-lg text-body-lg text-muted font-semibold">Mariam Bâ</span>
+<span class="font-data-sm text-data-sm text-muted sm:hidden">Vendeuse</span>
+</div>
+</div>
+<div class="flex items-center gap-4 sm:gap-6">
+<span class="hidden sm:block font-data-md text-data-md text-muted w-24 text-right">Vendeur</span>
+<div class="w-20 flex justify-end">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-data-sm text-data-sm border border-outline-variant">
+                            Inactif
+                        </span>
+</div>
+<button class="text-muted hover:text-ink transition-colors">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- List Footer / Summary -->
+<div class="p-4 bg-surface-container-low border-t border-line border-dashed flex justify-between items-center">
+<span class="font-label-caps text-label-caps text-ink-soft">TOTAL EFFECTIF</span>
+<span class="font-data-md text-data-md text-ink">3 Employés</span>
+</div>
+</section>
+<!-- Bottom padding for FAB and Nav -->
+<div class="h-24"></div>
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-24 md:bottom-8 right-6 z-40">
+<button class="bg-marigold text-ink flex items-center justify-center gap-2 px-5 py-4 rounded-2xl hover:scale-105 active:scale-95 transition-all duration-200 fab-glow">
+<span class="material-symbols-outlined text-[24px]" data-icon="person_add">person_add</span>
+<span class="font-headline-sm text-headline-sm hidden sm:block pr-1">Inviter</span>
+</button>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<!-- Assuming "Vente" is the main dashboard, this is an internal settings page, but user requested the shared nav layout. We will highlight None as it's 'Gestion des Employés', a sub-page, but since the JSON requires it to be present if rendered, we'll keep it inactive. Wait, the instructions say to suppress if it's a settings page. "You MUST exclude the navigation shell if the page intent is: Linear/Transactional... Task-Focused: Any sub-page featuring a 'Close' or 'Back' action". Let's assume 'Gestion des Employés' is a top-level settings destination in this context, but wait, the labels are Vente, Stock, Bilan. Employés doesn't fit exactly. I will suppress the BottomNav as per the relevance rule to focus on the canvas, but since it's asked in the Shared Components, I'll provide it but highlight nothing, OR actually follow the rule: "Relevance Check: If the page content does not logically sit under the categories defined in the JSON, suppress the navigation to prioritize the content canvas." Suppressing BottomNav. -->
+</body></html>

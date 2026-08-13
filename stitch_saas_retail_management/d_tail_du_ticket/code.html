@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Détail du Ticket - Chez Aïcha</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "market-green": "#2F7D5C",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "ink-soft": "#3A456B",
+                        "on-background": "#1b1c19",
+                        "primary-fixed-dim": "#bbc5eb",
+                        "inverse-primary": "#bbc5eb",
+                        "on-primary-fixed-variant": "#3b4665",
+                        "surface-container-high": "#eae8e3",
+                        "surface-bright": "#fbf9f4",
+                        "secondary-container": "#a4f3cb",
+                        "surface": "#fbf9f4",
+                        "surface-dim": "#dcdad5",
+                        "background": "#fbf9f4",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#002114",
+                        "tertiary-container": "#321e00",
+                        "on-surface": "#1b1c19",
+                        "marigold": "#E8A33D",
+                        "tertiary": "#150a00",
+                        "tertiary-fixed-dim": "#ffb956",
+                        "tertiary-fixed": "#ffddb5",
+                        "outline-variant": "#c6c6ce",
+                        "on-surface-variant": "#45464d",
+                        "secondary-fixed-dim": "#89d6b0",
+                        "surface-tint": "#535d7e",
+                        "outline": "#76767e",
+                        "on-secondary": "#ffffff",
+                        "primary": "#010a27",
+                        "inverse-surface": "#30312e",
+                        "on-secondary-fixed-variant": "#005237",
+                        "secondary-fixed": "#a4f3cb",
+                        "surface-variant": "#e4e2dd",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-container": "#217151",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "alert": "#C1443C",
+                        "primary-container": "#16213e",
+                        "paper": "#F5F3EE",
+                        "ink": "#16213E",
+                        "on-tertiary-container": "#bb7d15",
+                        "on-primary-container": "#7e89ab",
+                        "surface-container-low": "#f5f3ee",
+                        "primary-fixed": "#dae1ff",
+                        "on-primary-fixed": "#0f1a37",
+                        "on-primary": "#ffffff",
+                        "muted": "#8A8676",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#2a1800",
+                        "surface-container-highest": "#e4e2dd",
+                        "secondary": "#186b4c",
+                        "line": "#E3DFD3",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eee9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "20px",
+                        "stack-md": "20px",
+                        "unit": "4px",
+                        "margin-page": "24px",
+                        "item-gap": "8px",
+                        "stack-sm": "12px",
+                        "stack-lg": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Space Grotesk"],
+                        "headline-md": ["Space Grotesk"],
+                        "body-lg": ["Inter"],
+                        "data-md": ["IBM Plex Mono"],
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-caps": ["IBM Plex Mono"],
+                        "headline-sm": ["Space Grotesk"],
+                        "data-sm": ["IBM Plex Mono"],
+                        "data-lg": ["IBM Plex Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "data-md": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+                        "body-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "data-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "data-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.paper');
+            color: theme('colors.ink');
+        }
+        .receipt-edge {
+            background-image: radial-gradient(circle at 10px 0, transparent 10px, theme('colors.surface-container-lowest') 11px);
+            background-size: 20px 20px;
+            background-repeat: repeat-x;
+            height: 20px;
+            width: 100%;
+        }
+        .receipt-edge-bottom {
+            background-image: radial-gradient(circle at 10px 20px, transparent 10px, theme('colors.surface-container-lowest') 11px);
+            background-size: 20px 20px;
+            background-repeat: repeat-x;
+            height: 20px;
+            width: 100%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md antialiased pb-24 md:pb-0 flex flex-col items-center min-h-screen">
+<!-- Intent: TopAppBar - Explicitly NOT rendered via global shell logic because this is a "Task-Focused" sub-page (Historical Record) with a "Back" action. However, a local task header is provided. -->
+<header class="w-full max-w-[600px] flex justify-between items-center px-margin-page h-16 z-50 sticky top-0 bg-paper/90 backdrop-blur-md">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-ink">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<span class="font-headline-sm text-headline-sm text-ink font-bold">Détail du Ticket</span>
+<div class="w-10 h-10"></div> <!-- Spacer for alignment -->
+</header>
+<!-- Main Canvas -->
+<main class="w-full max-w-[600px] px-gutter pt-stack-md pb-stack-lg flex-1 flex flex-col">
+<!-- The Digital Receipt -->
+<div class="w-full bg-surface-container-lowest rounded-t-xl shadow-sm relative pt-6 pb-2 px-4 flex flex-col">
+<!-- Receipt Header -->
+<div class="text-center mb-stack-md">
+<h1 class="font-headline-md text-headline-md text-ink mb-1">Chez Aïcha</h1>
+<p class="font-data-md text-data-md text-muted">Ticket #128</p>
+<p class="font-data-sm text-data-sm text-muted mt-1">24 Oct 2023 • 14:32</p>
+</div>
+<!-- Status -->
+<div class="flex justify-center mb-stack-lg">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-market-green/12 text-market-green font-data-sm text-data-sm">
+<span class="material-symbols-outlined text-[14px] mr-1" data-icon="check_circle">check_circle</span>
+                    Payé
+                </span>
+</div>
+<!-- Line Items -->
+<div class="flex flex-col space-y-0 border-t border-line">
+<!-- Item 1 -->
+<div class="flex justify-between items-start py-stack-sm border-b border-line">
+<div class="flex items-start">
+<span class="mr-2 text-lg">🍅</span>
+<div>
+<p class="font-body-md text-body-md text-ink">Tomates Grappe</p>
+<p class="font-data-sm text-data-sm text-muted">2.5 kg x 3.50€</p>
+</div>
+</div>
+<span class="font-data-md text-data-md text-ink">8.75€</span>
+</div>
+<!-- Item 2 -->
+<div class="flex justify-between items-start py-stack-sm border-b border-line">
+<div class="flex items-start">
+<span class="mr-2 text-lg">🥖</span>
+<div>
+<p class="font-body-md text-body-md text-ink">Baguette Tradition</p>
+<p class="font-data-sm text-data-sm text-muted">3 x 1.10€</p>
+</div>
+</div>
+<span class="font-data-md text-data-md text-ink">3.30€</span>
+</div>
+<!-- Item 3 -->
+<div class="flex justify-between items-start py-stack-sm border-b border-line">
+<div class="flex items-start">
+<span class="mr-2 text-lg">🥛</span>
+<div>
+<p class="font-body-md text-body-md text-ink">Lait Demi-écrémé (Pack)</p>
+<p class="font-data-sm text-data-sm text-muted">1 x 5.40€</p>
+</div>
+</div>
+<span class="font-data-md text-data-md text-ink">5.40€</span>
+</div>
+</div>
+<!-- Summary -->
+<div class="mt-stack-md pt-stack-sm border-t border-dashed border-outline-variant flex flex-col space-y-2">
+<div class="flex justify-between items-center text-muted">
+<span class="font-body-sm text-body-sm">Sous-total</span>
+<span class="font-data-sm text-data-sm">17.45€</span>
+</div>
+<div class="flex justify-between items-center text-muted">
+<span class="font-body-sm text-body-sm">TVA (5.5%)</span>
+<span class="font-data-sm text-data-sm">0.96€</span>
+</div>
+<div class="flex justify-between items-end mt-2 pt-2 border-t border-line">
+<span class="font-headline-sm text-headline-sm text-ink font-bold">Total</span>
+<span class="font-data-lg text-data-lg text-ink font-bold">18.41€</span>
+</div>
+</div>
+<!-- Payment Method -->
+<div class="mt-stack-lg flex justify-between items-center bg-surface-container-high rounded-lg p-3">
+<div class="flex items-center text-ink-soft">
+<span class="material-symbols-outlined mr-2" data-icon="payments">payments</span>
+<span class="font-body-md text-body-md">Espèces</span>
+</div>
+<span class="font-data-md text-data-md text-ink-soft">18.41€</span>
+</div>
+</div>
+<div class="receipt-edge-bottom mb-stack-lg"></div>
+<!-- Action Area -->
+<div class="flex flex-col space-y-4 mt-auto">
+<button class="w-full h-14 bg-marigold text-ink font-headline-sm text-headline-sm font-bold rounded-xl flex items-center justify-center transition-transform active:scale-95 shadow-[0_4px_14px_0_rgba(232,163,61,0.39)]">
+<span class="material-symbols-outlined mr-2" data-icon="share" style="font-variation-settings: 'FILL' 1;">share</span>
+                Partager le reçu
+            </button>
+<button class="w-full h-12 bg-surface-container-lowest border border-line text-ink-soft font-body-md text-body-md font-semibold rounded-xl flex items-center justify-center transition-transform active:scale-95">
+<span class="material-symbols-outlined mr-2" data-icon="print">print</span>
+                Imprimer
+            </button>
+</div>
+</main>
+<!-- Navigation Shell Suppression: As per rules, TopAppBar and BottomNavBar are suppressed on task-focused sub-pages like History Details. -->
+</body></html>

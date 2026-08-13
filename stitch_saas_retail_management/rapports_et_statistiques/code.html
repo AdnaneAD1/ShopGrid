@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rapports &amp; Statistiques - Chez Aïcha</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=IBM+Plex+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#ffddb5",
+                        "primary-fixed-dim": "#bbc5eb",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#a4f3cb",
+                        "surface-container-high": "#eae8e3",
+                        "on-tertiary-fixed": "#2a1800",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb956",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "surface-container": "#f0eee9",
+                        "on-background": "#1b1c19",
+                        "secondary-fixed-dim": "#89d6b0",
+                        "on-primary": "#ffffff",
+                        "ink": "#16213E",
+                        "primary-container": "#16213e",
+                        "on-secondary-fixed": "#002114",
+                        "tertiary-container": "#321e00",
+                        "tertiary": "#150a00",
+                        "surface-container-highest": "#e4e2dd",
+                        "paper": "#F5F3EE",
+                        "market-green": "#2F7D5C",
+                        "background": "#fbf9f4",
+                        "ink-soft": "#3A456B",
+                        "alert": "#C1443C",
+                        "primary": "#010a27",
+                        "on-error": "#ffffff",
+                        "secondary": "#186b4c",
+                        "on-primary-fixed": "#0f1a37",
+                        "surface-tint": "#535d7e",
+                        "outline-variant": "#c6c6ce",
+                        "on-surface": "#1b1c19",
+                        "outline": "#76767e",
+                        "on-surface-variant": "#45464d",
+                        "inverse-on-surface": "#f2f1ec",
+                        "surface-variant": "#e4e2dd",
+                        "on-secondary-fixed-variant": "#005237",
+                        "on-primary-container": "#7e89ab",
+                        "on-secondary-container": "#217151",
+                        "surface-container-low": "#f5f3ee",
+                        "line": "#E3DFD3",
+                        "surface-dim": "#dcdad5",
+                        "surface-bright": "#fbf9f4",
+                        "primary-fixed": "#dae1ff",
+                        "muted": "#8A8676",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#30312e",
+                        "surface": "#fbf9f4",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#bb7d15",
+                        "secondary-container": "#a4f3cb",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#bbc5eb",
+                        "marigold": "#E8A33D",
+                        "on-primary-fixed-variant": "#3b4665"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "item-gap": "8px",
+                        "margin-page": "24px",
+                        "unit": "4px",
+                        "stack-lg": "40px",
+                        "stack-md": "20px",
+                        "stack-sm": "12px",
+                        "gutter": "20px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "label-caps": ["IBM Plex Mono"],
+                        "headline-sm": ["Space Grotesk"],
+                        "body-sm": ["Inter"],
+                        "data-lg": ["IBM Plex Mono"],
+                        "data-sm": ["IBM Plex Mono"],
+                        "data-md": ["IBM Plex Mono"],
+                        "headline-md": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "data-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "data-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "data-md": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+        
+        /* Custom scrollbar for receipt feel */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #E3DFD3; border-radius: 4px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface text-primary fixed top-0 w-full border-b border-line flex justify-between items-center px-margin-page h-16 w-full z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined icon-fill text-primary">storefront</span>
+<h1 class="font-headline-sm text-headline-sm text-ink">Chez Aïcha</h1>
+</div>
+<div class="font-data-md text-data-md text-market-green font-bold">
+            ● En ligne
+        </div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-[600px] mx-auto pt-24 pb-28 px-gutter flex flex-col gap-stack-lg">
+<!-- Header -->
+<section>
+<h2 class="font-headline-lg text-headline-lg text-ink">Bilan</h2>
+<p class="font-body-md text-body-md text-muted mt-1">Aperçu des performances actuelles</p>
+</section>
+<!-- KPI Grid -->
+<section class="grid grid-cols-2 gap-3">
+<!-- CA Mensuel (Full width emphasis) -->
+<div class="col-span-2 bg-surface-container-lowest border border-line rounded-xl p-4 flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-muted uppercase">Chiffre d'affaires mensuel</span>
+<div class="flex items-baseline gap-2">
+<span class="font-data-lg text-data-lg text-ink text-3xl">4 850,00</span>
+<span class="font-data-md text-data-md text-muted">FCFA</span>
+</div>
+<div class="mt-2 inline-flex items-center gap-1 bg-market-green/10 text-market-green px-2 py-1 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span class="font-data-sm text-data-sm">+12% vs mois prec.</span>
+</div>
+</div>
+<!-- Nombre de ventes -->
+<div class="col-span-1 bg-surface-container-lowest border border-line rounded-xl p-4 flex flex-col justify-between gap-2">
+<span class="font-label-caps text-label-caps text-muted uppercase">Nbr. Ventes</span>
+<span class="font-data-lg text-data-lg text-ink">342</span>
+</div>
+<!-- Produit Top -->
+<div class="col-span-1 bg-surface-container-lowest border border-line rounded-xl p-4 flex flex-col justify-between gap-2">
+<span class="font-label-caps text-label-caps text-muted uppercase">Top Produit</span>
+<div class="flex items-center gap-2">
+<span class="text-xl">🧼</span>
+<span class="font-body-md text-body-md text-ink font-semibold truncate">Savon Noir</span>
+</div>
+</div>
+</section>
+<!-- Chart Section -->
+<section class="bg-surface-container-lowest border border-line rounded-xl p-5">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-sm text-headline-sm text-ink">Ventes 7 derniers jours</h3>
+<span class="font-data-sm text-data-sm text-muted">FCFA</span>
+</div>
+<!-- Simple CSS Bar Chart -->
+<div class="relative h-40 flex items-end justify-between gap-2 border-b border-line pb-2">
+<!-- Bars (Heights simulate data) -->
+<div class="w-full flex flex-col items-center gap-2 group">
+<div class="w-full bg-surface-tint opacity-30 rounded-t-sm transition-all duration-300 group-hover:opacity-60 h-[40%]"></div>
+<span class="font-data-sm text-data-sm text-muted">Lu</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2 group">
+<div class="w-full bg-surface-tint opacity-30 rounded-t-sm transition-all duration-300 group-hover:opacity-60 h-[60%]"></div>
+<span class="font-data-sm text-data-sm text-muted">Ma</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2 group">
+<div class="w-full bg-surface-tint opacity-30 rounded-t-sm transition-all duration-300 group-hover:opacity-60 h-[45%]"></div>
+<span class="font-data-sm text-data-sm text-muted">Me</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2 group">
+<div class="w-full bg-marigold rounded-t-sm shadow-[0_0_10px_rgba(232,163,61,0.3)] transition-all duration-300 h-[85%]"></div>
+<span class="font-data-sm text-data-sm text-ink font-bold">Je</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2 group">
+<div class="w-full bg-surface-tint opacity-30 rounded-t-sm transition-all duration-300 group-hover:opacity-60 h-[70%]"></div>
+<span class="font-data-sm text-data-sm text-muted">Ve</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2 group">
+<div class="w-full bg-surface-tint opacity-30 rounded-t-sm transition-all duration-300 group-hover:opacity-60 h-[30%]"></div>
+<span class="font-data-sm text-data-sm text-muted">Sa</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2 group">
+<div class="w-full bg-surface-tint opacity-30 rounded-t-sm transition-all duration-300 group-hover:opacity-60 h-[20%]"></div>
+<span class="font-data-sm text-data-sm text-muted">Di</span>
+</div>
+</div>
+</section>
+<!-- Top Categories (Receipt Style) -->
+<section>
+<h3 class="font-headline-sm text-headline-sm text-ink mb-4">Top Catégories (Revenus)</h3>
+<div class="bg-surface-container-lowest border border-line rounded-xl p-4 flex flex-col">
+<!-- Header Row -->
+<div class="flex justify-between pb-2 border-b border-line border-dashed font-label-caps text-label-caps text-muted uppercase">
+<span>Catégorie</span>
+<span>Total (FCFA)</span>
+</div>
+<!-- Rows -->
+<div class="flex justify-between items-center py-3 border-b border-line border-dashed">
+<div class="flex items-center gap-3">
+<span class="text-lg">🧴</span>
+<span class="font-body-md text-body-md text-ink">Cosmétiques</span>
+</div>
+<span class="font-data-md text-data-md text-ink">1 250,00</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-line border-dashed">
+<div class="flex items-center gap-3">
+<span class="text-lg">🌶️</span>
+<span class="font-body-md text-body-md text-ink">Épices &amp; Condiments</span>
+</div>
+<span class="font-data-md text-data-md text-ink">980,00</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-line border-dashed">
+<div class="flex items-center gap-3">
+<span class="text-lg">🫘</span>
+<span class="font-body-md text-body-md text-ink">Céréales</span>
+</div>
+<span class="font-data-md text-data-md text-ink">740,00</span>
+</div>
+<div class="flex justify-between items-center py-3">
+<div class="flex items-center gap-3">
+<span class="text-lg">🧃</span>
+<span class="font-body-md text-body-md text-ink">Boissons</span>
+</div>
+<span class="font-data-md text-data-md text-ink">450,00</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 bg-surface border-t border-line z-50 md:hidden">
+<!-- Inactive -->
+<a class="flex flex-col items-center justify-center text-muted p-2 transition-transform active:scale-95 duration-200 hover:text-ink" href="#">
+<span class="material-symbols-outlined">point_of_sale</span>
+<span class="font-label-caps text-label-caps mt-1">Vente</span>
+</a>
+<!-- Inactive -->
+<a class="flex flex-col items-center justify-center text-muted p-2 transition-transform active:scale-95 duration-200 hover:text-ink" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-label-caps text-label-caps mt-1">Stock</span>
+</a>
+<!-- Active -->
+<a class="flex flex-col items-center justify-center text-marigold bg-primary-container rounded-xl p-2 transition-transform active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined icon-fill">leaderboard</span>
+<span class="font-label-caps text-label-caps mt-1">Bilan</span>
+</a>
+</nav>
+<!-- Optional FAB (Suppressed as per rules for Reporting screens, usually reserved for action-oriented screens like Home) -->
+</body></html>

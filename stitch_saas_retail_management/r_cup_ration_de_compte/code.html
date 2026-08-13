@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mot de passe oublié - Chez Aïcha</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#010a27",
+                        "on-primary-fixed-variant": "#3b4665",
+                        "tertiary-fixed": "#ffddb5",
+                        "tertiary-fixed-dim": "#ffb956",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "outline": "#76767e",
+                        "tertiary-container": "#321e00",
+                        "paper": "#F5F3EE",
+                        "inverse-surface": "#30312e",
+                        "on-primary-fixed": "#0f1a37",
+                        "secondary-fixed": "#a4f3cb",
+                        "surface-container-low": "#f5f3ee",
+                        "inverse-on-surface": "#f2f1ec",
+                        "muted": "#8A8676",
+                        "surface-container-high": "#eae8e3",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e4e2dd",
+                        "surface-bright": "#fbf9f4",
+                        "on-surface-variant": "#45464d",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#a4f3cb",
+                        "on-surface": "#1b1c19",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#2a1800",
+                        "on-tertiary-container": "#bb7d15",
+                        "surface-container": "#f0eee9",
+                        "secondary": "#186b4c",
+                        "on-secondary-fixed-variant": "#005237",
+                        "on-background": "#1b1c19",
+                        "surface-container-highest": "#e4e2dd",
+                        "alert": "#C1443C",
+                        "secondary-fixed-dim": "#89d6b0",
+                        "surface-tint": "#535d7e",
+                        "marigold": "#E8A33D",
+                        "primary-container": "#16213e",
+                        "outline-variant": "#c6c6ce",
+                        "inverse-primary": "#bbc5eb",
+                        "surface": "#fbf9f4",
+                        "line": "#E3DFD3",
+                        "background": "#fbf9f4",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#7e89ab",
+                        "primary-fixed-dim": "#bbc5eb",
+                        "primary-fixed": "#dae1ff",
+                        "tertiary": "#150a00",
+                        "surface-dim": "#dcdad5",
+                        "on-tertiary": "#ffffff",
+                        "ink-soft": "#3A456B",
+                        "on-secondary-fixed": "#002114",
+                        "on-secondary-container": "#217151",
+                        "ink": "#16213E",
+                        "market-green": "#2F7D5C"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "item-gap": "8px",
+                        "margin-page": "24px",
+                        "stack-lg": "40px",
+                        "stack-sm": "12px",
+                        "stack-md": "20px",
+                        "gutter": "20px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "data-sm": ["IBM Plex Mono"],
+                        "headline-md": ["Space Grotesk"],
+                        "data-lg": ["IBM Plex Mono"],
+                        "data-md": ["IBM Plex Mono"],
+                        "body-lg": ["Inter"],
+                        "label-caps": ["IBM Plex Mono"],
+                        "headline-sm": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "body-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "data-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "data-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "data-md": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+                        "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "body-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Base styles to ensure proper rendering */
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<!-- Note: TopAppBar and BottomNavBar are deliberately omitted per the "Semantic Shell Mandate - Automatic Suppression" for transactional/recovery flows. -->
+<body class="bg-paper text-ink min-h-screen flex flex-col justify-center items-center px-margin-page py-stack-lg selection:bg-marigold selection:text-ink">
+<!-- Main Container -->
+<main class="w-full max-w-[420px] flex flex-col gap-stack-lg">
+<!-- Header Section -->
+<header class="flex flex-col gap-stack-sm text-center">
+<div class="mx-auto mb-item-gap flex h-12 w-12 items-center justify-center rounded-xl bg-surface-container-lowest border border-line shadow-sm">
+<span class="material-symbols-outlined text-[24px] text-ink">lock_reset</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-ink">Mot de passe oublié ?</h1>
+<p class="font-body-md text-body-md text-muted px-4">
+                Entrez votre email ou numéro de téléphone pour recevoir un lien de réinitialisation.
+            </p>
+</header>
+<!-- Form Section -->
+<form class="flex flex-col gap-stack-md bg-surface-container-lowest p-margin-page rounded-xl border border-line shadow-sm">
+<div class="flex flex-col gap-unit">
+<label class="font-label-caps text-label-caps text-ink-soft uppercase tracking-wider" for="identifier">
+                    Email ou Téléphone
+                </label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-muted text-[20px] pointer-events-none">contact_mail</span>
+<input class="w-full bg-paper border border-line rounded-lg py-3 pl-10 pr-4 font-body-lg text-body-lg text-ink placeholder-muted focus:outline-none focus:border-marigold focus:ring-1 focus:ring-marigold transition-all duration-200" id="identifier" name="identifier" placeholder="ex: contact@boutique.com ou 0600000000" required="" type="text"/>
+</div>
+</div>
+<div class="pt-item-gap">
+<button class="w-full flex items-center justify-center gap-item-gap bg-marigold text-ink font-headline-sm text-headline-sm py-3 px-4 rounded-lg active:scale-95 transition-all duration-200 shadow-[0_4px_14px_0_rgba(232,163,61,0.25)] hover:shadow-[0_6px_20px_0_rgba(232,163,61,0.4)]" type="submit">
+                    Envoyer le lien
+                    <span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</div>
+</form>
+<!-- Footer / Navigation -->
+<footer class="flex justify-center mt-item-gap">
+<a class="inline-flex items-center gap-unit text-ink-soft hover:text-ink font-body-sm text-body-sm transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-[16px] transition-transform group-hover:-translate-x-1">arrow_back</span>
+                Retour à la connexion
+            </a>
+</footer>
+</main>
+<script>
+        // Simple visual feedback for form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const originalContent = btn.innerHTML;
+            
+            btn.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">progress_activity</span> Envoi...';
+            btn.style.pointerEvents = 'none';
+            btn.style.opacity = '0.8';
+
+            // Simulate network request
+            setTimeout(() => {
+                btn.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span> Lien envoyé';
+                btn.classList.remove('bg-marigold');
+                btn.classList.add('bg-secondary-container', 'text-on-secondary-container');
+                btn.style.boxShadow = 'none';
+                
+                // Reset after 3 seconds
+                setTimeout(() => {
+                    btn.innerHTML = originalContent;
+                    btn.classList.add('bg-marigold');
+                    btn.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+                    btn.style.pointerEvents = 'auto';
+                    btn.style.opacity = '1';
+                    btn.style.boxShadow = '';
+                }, 3000);
+            }, 1500);
+        });
+    </script>
+</body></html>

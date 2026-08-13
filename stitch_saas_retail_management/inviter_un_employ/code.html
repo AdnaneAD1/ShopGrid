@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inviter un employé - Chez Aïcha</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-primary": "#bbc5eb",
+                        "line": "#E3DFD3",
+                        "muted": "#8A8676",
+                        "secondary-fixed": "#a4f3cb",
+                        "tertiary-fixed-dim": "#ffb956",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c6c6ce",
+                        "marigold": "#E8A33D",
+                        "primary-container": "#16213e",
+                        "secondary-container": "#a4f3cb",
+                        "inverse-surface": "#30312e",
+                        "surface-bright": "#fbf9f4",
+                        "ink-soft": "#3A456B",
+                        "on-tertiary-container": "#bb7d15",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#ffddb5",
+                        "secondary-fixed-dim": "#89d6b0",
+                        "on-background": "#1b1c19",
+                        "tertiary-container": "#321e00",
+                        "on-tertiary-fixed": "#2a1800",
+                        "surface-container-high": "#eae8e3",
+                        "on-error": "#ffffff",
+                        "primary": "#010a27",
+                        "surface-dim": "#dcdad5",
+                        "alert": "#C1443C",
+                        "on-primary-container": "#7e89ab",
+                        "inverse-on-surface": "#f2f1ec",
+                        "outline": "#76767e",
+                        "surface-container-low": "#f5f3ee",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#dae1ff",
+                        "on-surface": "#1b1c19",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#150a00",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-secondary-fixed-variant": "#005237",
+                        "paper": "#F5F3EE",
+                        "primary-fixed-dim": "#bbc5eb",
+                        "surface-container": "#f0eee9",
+                        "on-error-container": "#93000a",
+                        "background": "#fbf9f4",
+                        "on-secondary-fixed": "#002114",
+                        "surface-variant": "#e4e2dd",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#217151",
+                        "ink": "#16213E",
+                        "market-green": "#2F7D5C",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "secondary": "#186b4c",
+                        "on-primary-fixed-variant": "#3b4665",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#fbf9f4",
+                        "on-surface-variant": "#45464d",
+                        "on-primary-fixed": "#0f1a37",
+                        "surface-tint": "#535d7e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "20px",
+                        "item-gap": "8px",
+                        "stack-md": "20px",
+                        "unit": "4px",
+                        "stack-lg": "40px",
+                        "margin-page": "24px",
+                        "stack-sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter", "sans-serif"],
+                        "data-md": ["IBM Plex Mono", "monospace"],
+                        "label-caps": ["IBM Plex Mono", "monospace"],
+                        "headline-md": ["Space Grotesk", "sans-serif"],
+                        "headline-lg": ["Space Grotesk", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "data-lg": ["IBM Plex Mono", "monospace"],
+                        "headline-sm": ["Space Grotesk", "sans-serif"],
+                        "data-sm": ["IBM Plex Mono", "monospace"],
+                        "body-sm": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+                        "data-md": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-md": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+                        "data-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "data-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500" }],
+                        "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        input[type="radio"]:checked + div {
+            border-color: #16213E; /* ink */
+            background-color: #F5F3EE; /* paper */
+        }
+        input[type="radio"]:checked + div .radio-icon {
+            color: #16213E; /* ink */
+        }
+        input[type="radio"]:checked + div .radio-border {
+            border-color: #E8A33D; /* marigold */
+            border-width: 4px;
+        }
+    </style>
+</head>
+<body class="bg-paper text-on-surface font-body-lg antialiased min-h-screen flex flex-col pt-16 pb-24 md:pb-0 md:justify-center md:items-center">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim fixed top-0 w-full border-b border-line dark:border-outline-variant flex justify-between items-center px-margin-page h-16 z-50">
+<div class="flex items-center gap-item-gap cursor-pointer hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-all active:scale-98 duration-200 p-2 rounded-lg -ml-2" onclick="history.back()">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">arrow_back</span>
+<span class="font-headline-sm text-headline-sm text-ink dark:text-inverse-on-surface">Retour</span>
+</div>
+<div class="text-muted font-data-md text-data-md text-right">
+<span>Invite</span>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="flex-1 w-full max-w-[600px] mx-auto px-gutter mt-stack-lg">
+<div class="mb-stack-lg">
+<h1 class="font-headline-lg text-headline-lg text-ink mb-item-gap">Nouvel Employé</h1>
+<p class="font-body-lg text-body-lg text-muted">Invitez un membre à rejoindre votre boutique pour gérer le stock et les ventes.</p>
+</div>
+<form class="space-y-stack-md" onsubmit="event.preventDefault(); alert('Invitation envoyée !');">
+<!-- Informations de base -->
+<div class="space-y-stack-sm bg-surface-container-lowest p-margin-page border border-line rounded-xl">
+<div>
+<label class="block font-label-caps text-label-caps text-ink-soft mb-unit" for="fullName">Nom complet</label>
+<input class="w-full bg-surface-container-lowest border border-line rounded-DEFAULT px-3 py-2 font-body-md text-body-md text-ink placeholder-muted focus:outline-none focus:ring-1 focus:ring-ink focus:border-ink transition-colors" id="fullName" name="fullName" placeholder="Ex: Ousmane Diallo" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-ink-soft mb-unit" for="contact">Numéro de téléphone ou Email</label>
+<input class="w-full bg-surface-container-lowest border border-line rounded-DEFAULT px-3 py-2 font-body-md text-body-md text-ink placeholder-muted focus:outline-none focus:ring-1 focus:ring-ink focus:border-ink transition-colors" id="contact" name="contact" placeholder="Ex: +221 77 123 45 67" required="" type="text"/>
+</div>
+</div>
+<!-- Rôle -->
+<div>
+<label class="block font-label-caps text-label-caps text-ink-soft mb-stack-sm">Rôle dans la boutique</label>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-item-gap">
+<label class="relative cursor-pointer">
+<input checked="" class="peer sr-only" name="role" type="radio" value="vendeur"/>
+<div class="border border-line rounded-xl p-4 hover:bg-surface-container-low transition-colors h-full flex flex-col justify-between">
+<div class="flex items-start justify-between mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-muted radio-icon">point_of_sale</span>
+<span class="font-headline-sm text-headline-sm text-ink">Vendeur</span>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant radio-border flex-shrink-0"></div>
+</div>
+<p class="font-body-sm text-body-sm text-muted">Peut enregistrer des ventes et consulter le stock. Idéal pour le personnel de caisse.</p>
+</div>
+</label>
+<label class="relative cursor-pointer">
+<input class="peer sr-only" name="role" type="radio" value="proprietaire"/>
+<div class="border border-line rounded-xl p-4 hover:bg-surface-container-low transition-colors h-full flex flex-col justify-between">
+<div class="flex items-start justify-between mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-muted radio-icon">admin_panel_settings</span>
+<span class="font-headline-sm text-headline-sm text-ink">Gérant</span>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant radio-border flex-shrink-0"></div>
+</div>
+<p class="font-body-sm text-body-sm text-muted">Accès complet. Peut modifier le stock, voir le bilan et gérer les employés.</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-stack-md pb-stack-lg md:pb-0">
+<button class="w-full bg-marigold text-ink font-headline-md text-headline-md py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-tertiary-fixed-dim transition-transform active:scale-95 duration-200 shadow-sm" style="box-shadow: 0 4px 14px 0 rgba(232, 163, 61, 0.39);" type="submit">
+<span class="material-symbols-outlined">send</span>
+                    Envoyer l'invitation
+                </button>
+</div>
+</form>
+</main>
+<!-- Navigation is suppressed on this task-focused transactional screen as per The UX Goal -->
+</body></html>

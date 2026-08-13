@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ajustement de stock</title>
+<!-- Google Fonts: Space Grotesk (Headline), IBM Plex Mono (Data), Inter (Body) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&amp;family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#186b4c",
+                      "error": "#ba1a1a",
+                      "on-secondary": "#ffffff",
+                      "ink-soft": "#3A456B",
+                      "secondary-fixed": "#a4f3cb",
+                      "inverse-surface": "#30312e",
+                      "on-error-container": "#93000a",
+                      "surface-variant": "#e4e2dd",
+                      "surface-tint": "#535d7e",
+                      "primary-fixed": "#dae1ff",
+                      "surface-container-low": "#f5f3ee",
+                      "on-tertiary-container": "#bb7d15",
+                      "outline": "#76767e",
+                      "tertiary-fixed-dim": "#ffb956",
+                      "on-secondary-fixed-variant": "#005237",
+                      "surface-container": "#f0eee9",
+                      "on-tertiary-fixed": "#2a1800",
+                      "background": "#fbf9f4",
+                      "primary": "#010a27",
+                      "marigold": "#E8A33D",
+                      "primary-container": "#16213e",
+                      "ink": "#16213E",
+                      "error-container": "#ffdad6",
+                      "surface-container-high": "#eae8e3",
+                      "secondary-fixed-dim": "#89d6b0",
+                      "tertiary": "#150a00",
+                      "on-surface": "#1b1c19",
+                      "on-secondary-fixed": "#002114",
+                      "tertiary-container": "#321e00",
+                      "tertiary-fixed": "#ffddb5",
+                      "primary-fixed-dim": "#bbc5eb",
+                      "alert": "#C1443C",
+                      "paper": "#F5F3EE",
+                      "inverse-on-surface": "#f2f1ec",
+                      "inverse-primary": "#bbc5eb",
+                      "secondary-container": "#a4f3cb",
+                      "on-surface-variant": "#45464d",
+                      "surface": "#fbf9f4",
+                      "line": "#E3DFD3",
+                      "on-primary-fixed": "#0f1a37",
+                      "market-green": "#2F7D5C",
+                      "muted": "#8A8676",
+                      "on-tertiary": "#ffffff",
+                      "on-background": "#1b1c19",
+                      "on-primary-fixed-variant": "#3b4665",
+                      "surface-bright": "#fbf9f4",
+                      "on-primary-container": "#7e89ab",
+                      "on-tertiary-fixed-variant": "#643f00",
+                      "surface-container-highest": "#e4e2dd",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#c6c6ce",
+                      "on-error": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "on-secondary-container": "#217151",
+                      "surface-dim": "#dcdad5"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "stack-md": "20px",
+                      "margin-page": "24px",
+                      "gutter": "20px",
+                      "item-gap": "8px",
+                      "stack-lg": "40px",
+                      "unit": "4px",
+                      "stack-sm": "12px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Space Grotesk"],
+                      "data-sm": ["IBM Plex Mono"],
+                      "data-lg": ["IBM Plex Mono"],
+                      "body-lg": ["Inter"],
+                      "headline-lg": ["Space Grotesk"],
+                      "data-md": ["IBM Plex Mono"],
+                      "body-md": ["Inter"],
+                      "headline-md": ["Space Grotesk"],
+                      "body-sm": ["Inter"],
+                      "label-caps": ["IBM Plex Mono"]
+              },
+              "fontSize": {
+                      "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "700"}],
+                      "data-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                      "data-lg": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-lg": ["15px", {"lineHeight": "22px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "data-md": ["14px", {"lineHeight": "20px", "fontWeight": "700"}],
+                      "body-md": ["13px", {"lineHeight": "18px", "fontWeight": "600"}],
+                      "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "700"}],
+                      "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600"}]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Custom styles to enforce the "Digital Ledger" aesthetic */
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Hide scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-sans antialiased">
+<!-- Top Navigation Shell (Adapted for Task Flow) -->
+<header class="w-full top-0 sticky bg-surface z-40 shadow-sm border-b border-transparent">
+<div class="flex justify-between items-center px-gutter py-stack-sm w-full max-w-[600px] mx-auto h-16">
+<button aria-label="Retour" class="text-on-surface-variant hover:scale-102 active:scale-95 transition-all w-10 h-10 flex items-center justify-start">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed absolute left-1/2 transform -translate-x-1/2">
+                Ajuster le stock
+            </h1>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 w-full max-w-[600px] mx-auto px-gutter py-stack-md flex flex-col gap-stack-lg">
+<!-- Product Summary Card (The "Ledger Row" representation) -->
+<section class="bg-surface-container-lowest border border-line rounded-xl p-4 flex gap-4 items-center shadow-sm">
+<div class="w-16 h-16 rounded-lg bg-surface-container border border-line overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A clean, brightly lit product photography shot of a 50cl clear plastic bottle of premium mineral water. The bottle features a minimalist blue and white label. It sits on a pristine white surface with soft studio lighting reflecting off the condensation on the plastic. High resolution, commercial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVtd8X8ptkGKrQ9XAAADFO5IS8VF6dWMppxe9AHikzk2-_RCvJSyEmk1Gk_MpvVcQ2ktdQUHXhzbHLWA5KsTcji6CUindwVNAnDQWlHsn909c_bKgqBVL0oWQ5aq577dsmnsjKiBjTq8x8pSiu7wwt-r-g4jjn3JTTP_j3p4orTstC-DFH57vh_bFUYxewKiXed8plHxDk2U1_c88oUrnS3rpulbWPHY_IkrfYDmf-RmV4UiW5wBYccg"/>
+</div>
+<div class="flex-1 min-w-0">
+<h2 class="font-body-md text-body-md text-primary truncate">Eau minérale 50cl</h2>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-data-sm text-data-sm text-muted bg-surface-container px-2 py-0.5 rounded border border-line">REF: 8472-EAU</span>
+</div>
+</div>
+<div class="flex flex-col items-end pl-4 border-l border-line border-dashed">
+<span class="font-label-caps text-label-caps text-muted">STOCK ACTUEL</span>
+<span class="font-data-lg text-[24px] font-bold text-primary leading-tight mt-1" id="current-stock">4</span>
+</div>
+</section>
+<!-- Tactile Input Section -->
+<section class="flex flex-col items-center justify-center py-4">
+<span class="font-label-caps text-label-caps text-muted mb-6 tracking-widest text-center">AJUSTEMENT DE LA QUANTITÉ</span>
+<div class="flex items-center justify-between w-full max-w-[320px]">
+<button class="w-16 h-16 rounded-full border border-line bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm active:scale-90 active:bg-surface-container transition-all duration-150" id="btn-decrease">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 0;">remove</span>
+</button>
+<div class="flex flex-col items-center justify-center w-32 relative">
+<!-- The large ledger input -->
+<span class="font-data-lg text-[72px] leading-none font-bold text-ink tracking-tighter" id="display-quantity">2</span>
+<!-- Decorative scanner brackets -->
+<div class="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-marigold opacity-50 -translate-x-2 -translate-y-2"></div>
+<div class="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-marigold opacity-50 translate-x-2 -translate-y-2"></div>
+<div class="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-marigold opacity-50 -translate-x-2 translate-y-2"></div>
+<div class="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-marigold opacity-50 translate-x-2 translate-y-2"></div>
+</div>
+<button class="w-16 h-16 rounded-full border border-line bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm active:scale-90 active:bg-surface-container transition-all duration-150" id="btn-increase">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 0;">add</span>
+</button>
+</div>
+<!-- Dynamic Status Badge -->
+<div class="mt-8 flex items-center justify-center">
+<div class="bg-error-container bg-opacity-20 text-alert border border-error-container font-data-sm text-data-sm px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-colors duration-300" id="diff-badge">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">arrow_downward</span>
+                    Différence: -2
+                </div>
+</div>
+</section>
+<!-- Mandatory Reason Dropdown -->
+<section class="flex flex-col gap-2 mt-4">
+<label class="font-label-caps text-label-caps text-ink-soft flex items-center gap-1" for="reason-select">
+                Sélectionner un motif <span class="text-alert">*</span>
+</label>
+<div class="relative group">
+<select class="w-full appearance-none bg-surface-container-lowest border border-line rounded-lg px-4 py-4 font-body-md text-body-md text-primary outline-none focus:border-marigold focus:ring-1 focus:ring-marigold transition-all cursor-pointer shadow-sm" id="reason-select">
+<option disabled="" selected="" value="">Choisir une raison...</option>
+<option value="erreur">Erreur de comptage</option>
+<option value="casse">Casse</option>
+<option value="vol">Vol</option>
+<option value="don">Don</option>
+<option value="peremption">Péremption</option>
+</select>
+<div class="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none text-outline group-focus-within:text-marigold transition-colors">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</section>
+<!-- Footer Action (Pushed to bottom) -->
+<div class="mt-auto pt-8 pb-safe">
+<button class="w-full bg-marigold text-ink font-headline-sm text-headline-sm font-bold py-4 rounded-xl text-center shadow-[0px_4px_12px_rgba(232,163,61,0.3)] hover:scale-[1.01] active:scale-95 transition-all flex justify-center items-center gap-2 border border-marigold">
+                Valider l'ajustement
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check</span>
+</button>
+</div>
+</main>
+<script>
+        // Lightweight JS for tactile UI updates
+        document.addEventListener('DOMContentLoaded', () => {
+            const currentStock = 4;
+            let newQuantity = 2;
+            
+            const displayEl = document.getElementById('display-quantity');
+            const diffBadge = document.getElementById('diff-badge');
+            const btnInc = document.getElementById('btn-increase');
+            const btnDec = document.getElementById('btn-decrease');
+
+            function updateUI() {
+                displayEl.textContent = newQuantity;
+                const diff = newQuantity - currentStock;
+                
+                let badgeHTML = '';
+                let badgeClasses = 'font-data-sm text-data-sm px-4 py-1.5 rounded-full flex items-center gap-1.5 transition-colors duration-300 border ';
+                
+                if (diff < 0) {
+                    badgeClasses += 'bg-error-container bg-opacity-20 text-alert border-error-container';
+                    badgeHTML = `<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">arrow_downward</span> Différence: ${diff}`;
+                } else if (diff > 0) {
+                    badgeClasses += 'bg-[#2F7D5C] bg-opacity-10 text-market-green border-[#2F7D5C] border-opacity-20';
+                    badgeHTML = `<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">arrow_upward</span> Différence: +${diff}`;
+                } else {
+                    badgeClasses += 'bg-surface-variant text-on-surface-variant border-outline-variant';
+                    badgeHTML = `Aucun changement`;
+                }
+                
+                diffBadge.className = badgeClasses;
+                diffBadge.innerHTML = badgeHTML;
+            }
+
+            btnInc.addEventListener('click', () => {
+                newQuantity++;
+                updateUI();
+            });
+
+            btnDec.addEventListener('click', () => {
+                if (newQuantity > 0) {
+                    newQuantity--;
+                    updateUI();
+                }
+            });
+            
+            // Initial render
+            updateUI();
+        });
+    </script>
+</body></html>
